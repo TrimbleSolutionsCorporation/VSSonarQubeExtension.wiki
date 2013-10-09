@@ -1,7 +1,7 @@
 # Issues Window
 From version 0.4, a new issue will replaces the output window in 0.3. All issues found by the extension will be shown in this window. This window also provides many additional controls to interact with server.
 
-![Image](../../../tree/master/wiki/issueswindow.png?raw=true)
+![Image](../../tree/master/wiki/issueswindow.png?raw=true)
 
 1. Menu Issues Options: User can retrieve all issues from a project, or user issues. Additionally to this the user can choose a project from the server for analysis
 2. When checked the issues in the issues window will not be updated when opening a new file
