@@ -21,7 +21,18 @@ From version 0.4, a new issue will replaces the output window in 0.3. All issues
 6. Creation Date - Filters by date
 7. Quick Links - some predefined searchs
 
-When issues are available in a view further controls will be presented to the user. The extension implements the workflow decrived in http://docs.codehaus.org/display/SONAR/Issues#Issues-Startingaworkflowofresolution for SonarQube version higher than 3.6
+### Affecting the status of issues in the issues window
+
+When a issue is selected in the issue window, it will bring up additional controls. The extension implements the workflow decrived in http://docs.codehaus.org/display/SONAR/Issues#Issues-Startingaworkflowofresolution for SonarQube version higher than 3.6
+
+![Image](../blob/master/wiki/affectingstatusofissues.png?raw=true)
+
+With these controls, the user can change the status, comment, assign and resolve the issues
+
+### Association of solution to a project in Sonar
+
+![Image](../blob/master/wiki/projectassociation.png?raw=true)
+
 
 
 # Menu Items and Command Bar
