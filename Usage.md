@@ -12,6 +12,8 @@ From version 0.4, a new issue will replaces the output window in 0.3. All issues
 7. Label providing error status, a tooltip will be available also showing the stacktrace
 8. Logged status information
 
+When issues are available in a view further controls will be presented to the user. The extension implements the workflow decrived in http://docs.codehaus.org/display/SONAR/Issues#Issues-Startingaworkflowofresolution for SonarQube version higher than 3.6
+
 
 # Menu Items and Command Bar
 
