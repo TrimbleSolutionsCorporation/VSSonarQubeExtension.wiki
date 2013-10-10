@@ -33,6 +33,7 @@ With these controls, the user can change the status, comment, assign and resolve
 
 ![Image](../blob/master/wiki/projectassociation.png?raw=true)
 
+The associate button will need to be pressed to finalize the operation
 
 
 # Menu Items and Command Bar
