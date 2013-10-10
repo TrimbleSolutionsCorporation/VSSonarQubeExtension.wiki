@@ -1,1 +1,1 @@
-Welcome to the VSSonarQubeExtension wiki!
+This extension allows Visual Studio to interact with a SonarQube server, in order to import issues into the development environment.
