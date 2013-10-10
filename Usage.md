@@ -1,4 +1,4 @@
-# Issues Window
+## Issues Window
 From version 0.4, a new issue will replaces the output window in 0.3. All issues found by the extension will be shown in this window. This window also provides many additional controls to interact with server.
 
 ![Image](../blob/master/wiki/issueswindow.png?raw=true)
