@@ -9,7 +9,7 @@ From version 0.4, a new issue will replaces the output window in 0.3. All issues
 4. Status information of what is happening
 5. Control Panel, provides additional options to interact with server
 
-## Control Panel in Issue Window
+### Control Panel in Issue Window
 
 ![Image](../blob/master/wiki/controlpanel.png?raw=true)
 
