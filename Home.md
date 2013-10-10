@@ -10,11 +10,11 @@ Follow [Controls](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Basic-Co
 Follow [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Development-and-Plugins) to know how to extend the extension
 
 ### Changelog
-Version 1.0
-•Control Panel 
-•Better visual integration with Visual Studio 
-•Local analysis provided by plugins 
-•Filter on issues 
+#### Version 1.0
+     * Control Panel 
+     * Better visual integration with Visual Studio 
+     * Local analysis provided by plugins 
+     * Filter on issues 
 
 Version 0.4
 •Issues window 
