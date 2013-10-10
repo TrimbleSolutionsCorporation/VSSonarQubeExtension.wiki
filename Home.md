@@ -7,4 +7,4 @@ Follow [Usage](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Usage) to k
 Follow [Controls](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Basic-Controls) to know some of the features available
 
 ### Development and Plugins
-Follow [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Extensibility-and-Plugins) to know how to extend the extension
+Follow [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Development-and-Plugins) to know how to extend the extension
