@@ -17,7 +17,7 @@ When a solution is open, the extension will try to auto associate it self with s
 A smart tag will be available to the user if clicking on top of the line where the violation is found, the user can choose directly the issue in the issues window using the smart tag
 A tooltip will also be show when hover the line with the issue
 
-** These features are available when there is a relevant plugin installed, check plugins page **
+**** These features are available when there is a relevant plugin installed, check plugins page [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Extensibility-and-Plugins)
 
 ### Coverage
 ![Image](../blob/master/wiki/coverage.png?raw=true)
