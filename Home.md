@@ -11,19 +11,19 @@ Follow [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Developme
 
 ### Changelog
 #### Version 1.0
-     * Control Panel 
-     * Better visual integration with Visual Studio 
-     * Local analysis provided by plugins 
-     * Filter on issues 
+     Control Panel 
+     Better visual integration with Visual Studio 
+     Local analysis provided by plugins 
+     Filter on issues 
 
-Version 0.4
-•Issues window 
-•suport SonarQube 3.6 
-•Project association window 
-•vb.net 
+#### Version 0.4
+     Issues window 
+     Suport SonarQube 3.6 
+     Project association window 
+     vb.net 
 
-Version 0.3
-•Support for c++, c# 
-•c++ local analysis 
-•Coverage display in editor 
-•Violations in editor 
+#### Version 0.3
+     Support for c++, c# 
+     c++ local analysis 
+     Coverage display in editor 
+     Violations in editor 
