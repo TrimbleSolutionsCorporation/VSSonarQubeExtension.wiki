@@ -9,6 +9,18 @@ From version 0.4, a new issue will replaces the output window in 0.3. All issues
 4. Status information of what is happening
 5. Control Panel, provides additional options to interact with server
 
+## Control Panel in Issue Window
+
+![Image](../blob/master/wiki/controlpanel.png?raw=true)
+
+1. Project - Allows the user to associate the current solution, or choose a project from server
+2. Users - Allows to filter what is shown on the view by users
+3. Status - Filters by status
+4. Severity - Filters by severity
+5. Resolution - Filters by resolution
+6. Creation Date - Filters by date
+7. Quick Links - some predefined searchs
+
 When issues are available in a view further controls will be presented to the user. The extension implements the workflow decrived in http://docs.codehaus.org/display/SONAR/Issues#Issues-Startingaworkflowofresolution for SonarQube version higher than 3.6
 
 
