@@ -4,6 +4,6 @@ As of version 1.0, all server and local analysis is provided by plugins. The ext
 
 See plugins folder
 
-* C++ Community Editon (open source)
+* C++ Community Editon (open source) - [CxxPlugin](https://github.com/jmecosta/CxxPlugin)
 * Cs (only server analysis and coverage)
 * VbNet (only server analysis and coverage)
