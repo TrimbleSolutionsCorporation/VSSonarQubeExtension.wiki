@@ -2,7 +2,7 @@ This extension allows Visual Studio to interact with a SonarQube server, in orde
 
 ### Usage
 1. [Authentication and Configuration](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Authentication-and-Configuration)
-2. [Visual Studio Modes] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Usage)
+2. [Visual Studio Modes] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Visual-Studio-Modes)
 3. [Query Issues] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Query-Issues)
 4. [Server Analysis] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Server-Analysis)
 5. [Local Analysis] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Local-Analysis)
