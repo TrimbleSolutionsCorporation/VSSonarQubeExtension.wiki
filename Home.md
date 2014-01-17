@@ -1,12 +1,12 @@
 This extension allows Visual Studio to interact with a SonarQube server, in order to import issues into the development environment. To use the extension, access the menu Sonar and start the issues window.
 
-![Image](../blob/master/wiki/startissueswindow.png?raw=true)
+![Image](blob/master/wiki/startissueswindow.png?raw=true)
 
 This is how it looks:
 
 From version 0.4, a new issue will replaces the output window in 0.3. All issues found by the extension will be shown in this window. This window also provides many additional controls to interact with server.
 
-![Image](../blob/master/wiki/issueswindow.png?raw=true)
+![Image](blob/master/wiki/issueswindow.png?raw=true)
 
 1. Menu Issues Options: Access general configurations and plugin configurations.
 2. Extension point, to support plugin tools 
@@ -16,7 +16,7 @@ From version 0.4, a new issue will replaces the output window in 0.3. All issues
 6. Status Bar
 
 
-![Image](../blob/master/wiki/menuandcommandbar.png?raw=true)
+![Image](blob/master/wiki/menuandcommandbar.png?raw=true)
 
 1. When enable it will retrive issues from server and populate the editor and issues window
 2. When enable it will run local analysis (c++ only) and report issues in modified lines only
