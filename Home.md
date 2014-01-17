@@ -19,7 +19,7 @@ This is how it looks:
 4. [Changing Status of Issues] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Change-Status-Issues)
 5. [Server Analysis] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Server-Analysis)
 6. [Local Analysis] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Local-Analysis)
-7. [Troubleshooting] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Troubleshooting)
+7. [Troubleshooting] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Troubleshooting-and-FAQ)
 
 ## Development and Plugins
 Follow [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Development-and-Plugins) to know how to extend the extension
