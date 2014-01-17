@@ -9,7 +9,8 @@
 **Once a new authentication is set all information in the issues window will be reseted**
 
 ## Configuration of the view
+![Image](../blob/master/wiki/issueswindowlayout.png?raw=true)
 
-## Plugin Configuration
-
-The plugin controller provides authentication settings for plugins
+## Plugins Configuration
+When applicable plugins can configured by opening the plugin options.
+![Image](../blob/master/wiki/pluginconfiguration.png?raw=true)
