@@ -32,7 +32,7 @@ These are the options
 * Quick Links: My Issues In Project: Will query server and retrieve all issues assign to the current user for the current project from server regardless of the filter above. After all issues are retrieved a filtering is applied.
 * Quick Links: All Issues In Project: Will query server and retrieve all issues assign to the current user from server regardless of the filter above. After all issues are retrieved a filtering is applied.
 
-** When using the quick links, be aware of the potential delays since no filtering is provided to the query **
+**When using the quick links, be aware of the potential delays since no filtering is provided to the query**
 
 
 ### Check Violations, Both Server and Local (Only C++ Analysis)
