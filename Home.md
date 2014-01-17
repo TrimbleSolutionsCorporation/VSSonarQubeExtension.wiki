@@ -1,4 +1,3 @@
-## Requirements
 **When using VS2010 or VS2012, you will need to install http://www.microsoft.com/en-us/download/details.aspx?id=40764**
 
 This extension allows Visual Studio to interact with a SonarQube server, in order to import issues into the development environment. To use the extension, access the menu Sonar and start the issues window.
