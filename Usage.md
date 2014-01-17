@@ -15,7 +15,8 @@ When a solution is open, the extension will try to auto associate it self with s
 
 ## Query Issues
 
-Issues can be queried weather the solution is open or not. A pre requisite is that a project is associated against the current session. This is the layout
+Issues can be queried whether the solution is open or not. A pre-requisite is that a project is associated against the current session. This is the layout
+
 ![Image](../blob/master/wiki/IssuesController.png?raw=true)
 
 These are the options
