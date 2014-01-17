@@ -1,4 +1,4 @@
-# Using the extension without a solution open
+## Using the extension without a solution open
 
 The extension can be used to access project information, to do this choose a project in the side panel and press associate.
 
@@ -9,7 +9,7 @@ Once this is done verify that the association information is correctly displayed
 
 With the control panel, you can modify your query by selecting the relevant filtering options. See Issues query section for more details
 
-# Using the extension with a solution open
+## Using the extension with a solution open
 
 When a solution is open, the extension will try to auto associate it self with server, however if this does not work the control panel can be used to manually associate the solution to a project in SonarQube. 
 
@@ -18,7 +18,7 @@ The user can choose if this association is to be taken at next VS startup or not
 
 This can be reverted by repeating the procedure
 
-# Query Issues
+## Query Issues
 
 Issues can be queried whether the solution is open or not. A pre-requisite is that a project is associated against the current session. This is the layout
 
@@ -34,19 +34,23 @@ These are the options
 
 **When using the quick links, be aware of the potential delays since no filtering is provided to the query**
 
-# Check Violations, Both Server and Local (Only C++ Analysis)
+## SonarQube Analysis
+Once a solution is open and associated the Analysis option will be unlocked. In here a user can choose between server and local analysis.
 
-![Image](../blob/master/wiki/localandserveranalysis.png?raw=true)
+![Image](../blob/master/wiki/analysisoptions.png?raw=true)
 
-A smart tag will be available to the user if clicking on top of the line where the violation is found, the user can choose directly the issue in the issues window using the smart tag
-A tooltip will also be show when hover the line with the issue
+### Server Analysis
+After pressing Start button, you should see a status bar busy. This indicates the extension will now query for issues for each file in view. If issues are found they will be showned in the issues window and in the editor window. A tooltip will also be show when hover the line in the editor with the issue.
+![Image](../blob/master/wiki/ServerAnalysis.png?raw=true)
 
 **** These features are available when there is a relevant plugin installed, check plugins page [Plugins](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Extensibility-and-Plugins)
 
 ### Coverage
+Coverage can be retrieved when Server analysis is set.
 ![Image](../blob/master/wiki/coverage.png?raw=true)
 
 ### Source Differences
+Source differences can be retrieved when Server analysis is set.
 ![Image](../blob/master/wiki/sourcedifferences.png?raw=true)
 
 
