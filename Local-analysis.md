@@ -1,4 +1,3 @@
-
 Changing from Server to Local sets this mode. 4 modes are available for local analysis. File, Analysis, Preview and Incremental
 
 **Local analysis is provided by the installed plugins, some modes might not be supported in some plugins**
@@ -6,7 +5,7 @@ Changing from Server to Local sets this mode. 4 modes are available for local an
 ![Image](../blob/master/wiki/localanalysis.png?raw=true)
 
 ## File
-This mode will analyse the open file in view only. The user can set retrieve issues only on modified lines or all issues in file. Once Start is issued it will remain running until switch off.
+This mode will analyse the open file only. The user can retrieve issues only on modified lines or all issues in file. Once Start is issued it will remain running until switch off.
 ![Image](../blob/master/wiki/localfileanalysis.png?raw=true)
 
 ## Analysis
