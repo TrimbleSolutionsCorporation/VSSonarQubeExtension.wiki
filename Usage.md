@@ -1,4 +1,4 @@
-## Using the extension without a solution open
+# Using the extension without a solution open
 
 The extension can be used to access project information, to do this choose a project in the side panel and press associate.
 
@@ -9,7 +9,7 @@ Once this is done verify that the association information is correctly displayed
 
 With the control panel, you can modify your query by selecting the relevant filtering options. See Issues query section for more details
 
-## Using the extension with a solution open
+# Using the extension with a solution open
 
 When a solution is open, the extension will try to auto associate it self with server, however if this does not work the control panel can be used to manually associate the solution to a project in SonarQube. 
 
@@ -18,7 +18,7 @@ The user can choose if this association is to be taken at next VS startup or not
 
 This can be reverted by repeating the procedure
 
-## Query Issues
+# Query Issues
 
 Issues can be queried whether the solution is open or not. A pre-requisite is that a project is associated against the current session. This is the layout
 
@@ -34,8 +34,7 @@ These are the options
 
 **When using the quick links, be aware of the potential delays since no filtering is provided to the query**
 
-
-### Check Violations, Both Server and Local (Only C++ Analysis)
+# Check Violations, Both Server and Local (Only C++ Analysis)
 
 ![Image](../blob/master/wiki/localandserveranalysis.png?raw=true)
 
