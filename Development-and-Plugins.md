@@ -5,7 +5,7 @@ As of version 1.0, all server and local analysis is provided by plugins. The ext
 See plugins folder
 
 * C++ Community Editon (open source) - [CxxPlugin](https://github.com/jmecosta/CxxPlugin)
-* Cpp Sonar Source
-* Cs (only server analysis and coverage)
-* VbNet (only server analysis and coverage)
+* Cpp Sonar Source [CppPlugin](http://jmecsoftware.com)
+* Cs (only server analysis and coverage) [CsPlugin](http://jmecsoftware.com)
+* VbNet (only server analysis and coverage) [VbNetPlugin](http://jmecsoftware.com)
 * Duplications - [Duplications](https://github.com/jmecosta/DuplicationsPlugin)
