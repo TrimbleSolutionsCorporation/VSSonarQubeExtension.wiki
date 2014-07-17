@@ -1,5 +1,5 @@
 ## Authentication
-![Image](../blob/master/wiki/authentication.png?raw=true)
+![Image](images/authentication.png)
 
 !!!! Please authenticate before using the extension.
 
@@ -8,10 +8,21 @@
 
 **Once a new authentication is set all information in the issues window will be reseted**
 
-## Configuration of the view
-The way the issues are displayed is controlled by these checkboxes. If unchecked, they will be hidden. Moving columns will make their position permanent so the user can have their own custom view always set.
-![Image](../blob/master/wiki/issueswindowlayout.png?raw=true)
+## Extension Properties
+Extension settings are available via  Menu > Properties in the Issues Window
+![Image](images/properties.png)
 
-## Plugins Configuration
-When applicable plugins can configured by opening the plugin options.
-![Image](../blob/master/wiki/pluginconfiguration.png?raw=true)
+### General Properties
+Analysis settings can be configured using the general properties
+![Image](images/generalproperties.png)
+
+### Configuration of the view
+The way the issues are displayed is controlled by these checkboxes. If unchecked, they will be hidden. Moving columns will make their position permanent so the user can have their own custom view always set.
+![Image](images/issueswindowlayout.png)
+
+### Plugins Manager
+Plugins are installed via the plugin manager
+![Image](images/pluginmanager.png)
+
+#### Specific plugin settings
+If a plugin provides additional settings they will show also in the extension properties.

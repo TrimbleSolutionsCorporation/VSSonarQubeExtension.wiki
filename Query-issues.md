@@ -1,6 +1,6 @@
 Issues can be queried whether the solution is open or not. A pre-requisite is that a project is associated against the current session. This is the layout
 
-![Image](../blob/master/wiki/IssuesController.png?raw=true)
+![Image](images/IssuesController.png)
 
 These are the options
 * Apply Filter: applies the current filtering to the issues in the view, it will not query the server
