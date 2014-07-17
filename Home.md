@@ -4,7 +4,7 @@ http://visualstudiogallery.msdn.microsoft.com/7fc312c3-f1ab-49f8-b286-dbf7fff373
 
 This extension allows Visual Studio to interact with a SonarQube server, in order to import issues into the development environment. To use the extension, access the menu Sonar and start the issues window.
 
-![Image](blob/master/wiki/startissueswindow.png?raw=true)
+![Image](startissueswindow.png?raw=true)
 
 This is how it looks:
 ![Image](images/issueswindow.png)
