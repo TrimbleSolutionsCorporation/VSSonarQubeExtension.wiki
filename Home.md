@@ -18,7 +18,7 @@ This is how it looks:
 6. Status Bar
 
 ## Usage
-1. [Authentication and Configuration](https://github.com/jmecosta/VSSonarQubeExtension/wiki/Authentication-and-Configuration)
+1. [Authentication and Configuration](Authentication-and-Configuration)
 2. [Visual Studio Modes] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Visual-Studio-Modes)
 3. [Query Issues] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Query-Issues)
 4. [Changing Status of Issues] (https://github.com/jmecosta/VSSonarQubeExtension/wiki/Change-Status-Issues)
