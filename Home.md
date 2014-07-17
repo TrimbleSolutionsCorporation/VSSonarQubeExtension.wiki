@@ -7,6 +7,8 @@ This extension allows Visual Studio to interact with a SonarQube server, in orde
 ![Image](../images/startissueswindow.png?raw=true)
 
 This is how it looks:
+[[/images/issueswindow.png]]
+
 ![Image](images/issueswindow.png)
 
 1. Menu Issues Options: Access general configurations and plugin configurations.
