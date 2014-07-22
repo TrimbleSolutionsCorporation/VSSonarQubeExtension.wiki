@@ -22,7 +22,7 @@ The way the issues are displayed is controlled by these checkboxes. If unchecked
 
 ### Plugins Manager
 Plugins are installed via the plugin manager
-[[/images/pluginmanager.png]]
+[[/images/pluginManager.png]]
 
 #### Specific plugin settings
 If a plugin provides additional settings they will show also in the extension properties.
