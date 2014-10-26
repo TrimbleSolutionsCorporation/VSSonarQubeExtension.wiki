@@ -14,7 +14,7 @@ Extension settings are available via  Menu > Properties in the Issues Window
 
 ### General Properties
 Analysis settings can be configured using the general properties
-![Image](images/generalproperties.png)
+![Image](images/GeneralProperties.png)
 
 ### Configuration of the view
 The way the issues are displayed is controlled by these checkboxes. If unchecked, they will be hidden. Moving columns will make their position permanent so the user can have their own custom view always set.
@@ -22,7 +22,7 @@ The way the issues are displayed is controlled by these checkboxes. If unchecked
 
 ### Plugins Manager
 Plugins are installed via the plugin manager
-![Image](images/pluginmanager.png)
+[[/images/pluginManager.png]]
 
 #### Specific plugin settings
 If a plugin provides additional settings they will show also in the extension properties.
