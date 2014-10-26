@@ -8,11 +8,10 @@ This extension allows Visual Studio to interact with a SonarQube server, in orde
 This is how it looks:
 [[/images/issueswindow.png]]
 
-1. Menu Issues Options: Access general configurations and plugin configurations.
-2. Extension point, to support plugin tools 
-3. When checked, the tags in the editor will be disabled
-4. Control Panel
-5. Issues window datagrid
+1. Menu Issues Options and Extension point, to support plugin tools: Access general configurations and plugin configurations.
+2. Project association
+4. Issues Grid
+5. Analysis Modes
 6. Status Bar
 
 ## Usage
