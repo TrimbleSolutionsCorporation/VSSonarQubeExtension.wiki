@@ -13,11 +13,6 @@ With the control panel, you can modify your query by selecting the relevant filt
 
 When a solution is open, the extension will try to auto associate it self with server, however if this does not work the control panel can be used to manually associate the solution to a project in SonarQube. 
 
-The user can choose if this association is to be taken at next VS startup or not by selecting the relevant option in the next dialog. 
-![Image](images/associateaprojecttodsk.png)
-
-This can be reverted by repeating the procedure
-
 
 
 
