@@ -21,7 +21,7 @@ The way the issues are displayed is controlled by these checkboxes. If unchecked
 ![Image](images/issueswindowlayout.png)
 
 ### Plugins Manager
-Plugins are installed via the plugin manager
+Plugins are installed via the plugin manager. Make sure only one Visual Studio instance is running
 [[/images/pluginManager.png]]
 
 #### Specific plugin settings
