@@ -14,13 +14,16 @@ This is how it looks:
 5. Analysis Modes
 6. Status Bar
 
+
+
 ## Usage
 1. [Authentication and Configuration](Authentication-and-Configuration)
-2. [Visual Studio Modes] (Visual-Studio-Modes)
+1. [Tailoring the view](LookAndFeel)
 3. [Query Issues] (Query-Issues)
-4. [Changing Status of Issues] (Change-Status-Issues)
 5. [Server Analysis] (Server-Analysis)
 6. [Local Analysis] (Local-Analysis)
+7. [Changing Status of Issues - Server mode] (Change-Status-Issues)
+7. [Using the extension with solution closed and open] (Visual-Studio-Modes)
 7. [Troubleshooting] (Troubleshooting-and-FAQ)
 
 ## Development and Plugins
