@@ -68,14 +68,14 @@ Plugins are installed via the plugin manager.
 
 ![Image](images/install-plugin-1.png)
 
-1. Locate the plugin you want to install and press open
+2. Locate the plugin you want to install and press open
 
 ![Image](images/install-plugin-1.png)
 
 ## Upgrading a plugin
 1. First uninstall the previous version of the plugin and restart visual studio
-1. Verify that the plugin no longer exists in the plugin manager
-1. Follow the previous section to install the new
+2. Verify that the plugin no longer exists in the plugin manager
+3. Follow the previous section to install the new
 
 # License Manager
 When available licenses can be configured here.
