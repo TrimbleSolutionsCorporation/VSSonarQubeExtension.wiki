@@ -65,9 +65,11 @@ Plugins are installed via the plugin manager.
 
 ## Installing a plugin
 1. Press the + sign.
+
 ![Image](images/install-plugin-1.png)
 
 1. Locate the plugin you want to install and press open
+
 ![Image](images/install-plugin-1.png)
 
 ## Upgrading a plugin
