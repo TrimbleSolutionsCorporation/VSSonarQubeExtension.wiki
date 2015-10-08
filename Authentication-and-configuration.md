@@ -63,6 +63,17 @@ Plugins are installed via the plugin manager.
 1. Plugin information
 1. Plugin specific configuration. If a pluign provides additional settings they will show also in the extension properties.
 
+## Installing a plugin
+1. Press the + sign.
+![Image](images/install-plugin-1.png)
+1. Locate the plugin you want to install and press open
+![Image](images/install-plugin-1.png)
+
+## Upgrading a plugin
+1. First uninstall the previous version of the plugin and restart visual studio
+1. Verify that the plugin no longer exists in the plugin manager
+1. Follow the previous section to install the new
+
 # License Manager
 When available licenses can be configured here.
 ![Image](images/license-manager.png)
