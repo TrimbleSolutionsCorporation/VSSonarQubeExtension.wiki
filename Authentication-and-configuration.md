@@ -78,9 +78,11 @@ Plugins are installed via the plugin manager.
 3. Follow the previous section to install the new
 
 # License Manager
-When available licenses can be configured here.
+When available licenses can be configured here. Trial licenses might not be available
 ![Image](images/license-manager.png)
 
 1. Displays available licenses
 1. Generate user token to enable a license in server
 1. Refreshs available licenses
+
+
