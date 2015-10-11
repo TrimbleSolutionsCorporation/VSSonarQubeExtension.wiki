@@ -21,6 +21,7 @@ This is how it looks:
 2. Login, left click connection icon. or right click to bring context menu
 
 [[/images/connect.png]]
+
 Once connected the icon will trun blue
 
 3. The association window will show automatically after connection, if not then the window can be called by right Clicking on connection icon
@@ -28,9 +29,11 @@ Once connected the icon will trun blue
 [[/images/associationwindow.png]]
 
 4. Select project and click associate
+ 
 [[/images/chooseproject.png]]
 
 5. If everything went correctly, the project name should be indicated in the drop box
+
 [[/images/okassociation.png]]
 
 
