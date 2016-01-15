@@ -21,19 +21,14 @@ This is how it looks:
 
 [[/images/connect.png]]
 
-Once connected the icon will trun blue
+Once connected the icon will turn blue
 
-3. The association window will show automatically after connection, if not then the window can be called by right Clicking on connection icon
-
-[[/images/associationwindow.png]]
-
-4. Select project and click associate
+3. If project can be associatiated automatically it will, and the information displayed in the assocaition window. If not it can be selected from the side pane
  
 [[/images/chooseproject.png]]
 
-5. If everything went correctly, the project name should be indicated in the drop box
+5. If everything went correctly, the project name should be indicated in the status dialog
 
-[[/images/okassociation.png]]
 
 
 
