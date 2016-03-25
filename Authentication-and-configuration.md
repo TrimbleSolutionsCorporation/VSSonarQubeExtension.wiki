@@ -72,10 +72,12 @@ Plugins are installed via the plugin manager.
 
 ![Image](images/install-plugin-1.png)
 
+3. Restart visual studio to ensure everything is working properly
+
 ## Upgrading a plugin
-1. First uninstall the previous version of the plugin and restart visual studio
-2. Verify that the plugin no longer exists in the plugin manager
-3. Follow the previous section to install the new
+1. First uninstall the previous version of the plugin using the unistall button and restart visual studio.
+2. Verify that the plugin no longer exists in the plugin manager.
+3. Follow the previous section to install the new. 
 
 # License Manager
 When available licenses can be configured here. Trial licenses might not be available
