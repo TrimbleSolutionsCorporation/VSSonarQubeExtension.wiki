@@ -1,18 +1,26 @@
-Changing from Server to Local sets this mode. 4 modes are available for local analysis. File, Analysis, Preview and Incremental
-
-**Local analysis is provided by the installed plugins, some modes might not be supported in some plugins**
 
 ![Image](images/local-analysis.png)
 
-1. From left to right.
-    - Associate a folder to a project
-    - (1) File Analysis, this mode will analyse the open file only. The user can retrieve issues only on modified lines or all issues in file. Once Start is issued it will remain running until switch off.
-    - (2) Incremental, this mode will run a analysis only on modified files without updating the information on server. This is a one shot analysis and only runs after the user as press start button. 
-    - (3) Preview, this mode will run a full analysis on the project without updating the information on server. This is a one shot analysis and only runs after the user as press start button.
-    - (4) Analysis, this mode will run a full analysis on the project and update the information on server. This is a one shot analysis and only runs after the user as press start button.
-    - Cancel, cancel current analysis
-    - Opens Log in visual studio or defined editor
-    - Go to previous issue in view
-    - Go to next issue in view
-2. Flyout with current analysis running log
+## Basic usage
+In short follow the next step to get dource code analysed.
+
+1. Select Local Analsys, number 1 in figure.
+2. Open analysis options, number 2 in figure.
+3. Make sure File analsysis is enabled, and save file, number 3 in figure.
+
+Issues should appear in both editor and in the issues window.
+
+Incremental, preview and full analysis are calling sonar msbuild analyser and will not import issues into editor. Instead they will or update a analysis in server (full analysis) or open a html report with the current issues locally (preview and incremental).
+
+Incremental mode is currently supported in 5.2 and above.
+
+**Local analysis is provided by the installed plugins, some modes might not be supported in some plugins**
+
+## Showing only issues on modified lines.
+
+In the figure above, number 4 when checked will report issues only in modified lines.
+
+## Filter false positives
+
+In figure above, number 5 when checked will filter issues that are marked as false positives in server.
 

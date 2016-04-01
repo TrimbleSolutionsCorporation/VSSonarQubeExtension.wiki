@@ -10,19 +10,16 @@ This contains all configurations for the extension and for the plugins. The cont
 
 3, Reset all changes is used to bring the extension to the default state. So all saved settings for all projects will be forgotten. 
 
-# General Settings
+# General Settings - authentication
 ![Image](images/general-settings.png)
 
-## Authentication and Connecting to server
-
-![Image](images/authentication-and-connection.png)
-
 ****
-**Please authenticate before using the extension (1) and (2).** Once a new authentication a re-synch with the server will be made and analysis can be started.
+**Please fill in details about server before using the extension (1) and (2).** Once a new authentication a re-synch with the server will be made and analysis can be started. Tokens can be used, in that case leave password field empty and put token under the username field.
 
 
+When connect at start is enabled, visual studio will connect to server automatically. Test connection will validate (3) and connect to server (4) will establish a connection.
 
-When connect at start is enabled (3), after a visual studio starts the extension will try to connect to server. Clear cache (4) can be used to reset the data association in the current session (when settings in server changed), a restart of visual studio effectively does the same. 
+**dont forget to save after changing settings**
 
 On the main window the connection can also be established after the authentication is done.
 
@@ -42,19 +39,17 @@ On the main window the connection can also be established after the authenticati
 
 1. enable debug mode for the extension, when selected all exceptions found during will be logged in the Visual Studio Output window (VSSonarQubeOutput)
 
-# Analysis Options
-This configures the options for local analysis
+# Setup the analysis environment
+**Ensure you have powershell 4.0 before running the configuration**
+
 ![Image](images/analysis-options.png)
 
-1. Java executable, local analysis requires a valid java installation. Please install Java 7 or 8. The extension automatically detects the location, if not use browser button.
-1. SonarQube runner, all analysis mode require sonar runner to be installed. The extension distributes one version, if required this can be changed using the browse button
-1. Enable debug, passes -X to the analysis. So all debug information is logged during local analysis
-1. Timeout, stops analysis if duration exceeds the timeout value specified
-1. Excluded plugins, some plugins fail the analysis if they are enabled. You can add more to the list here.
-1. Once a association is made, project information is displayed in these fields. All are read only.  
+1. Press download, this will install chocolatey and some additional code analysers like cppcheck.
+
+If you are behind a proxy can download the wrapper from https://github.com/jmecsoftware/sonar-cxx-msbuild-tasks and then set manually those paths in the Wrapper Path. If you are behind proxy you might want to check also the same page for more details about the analysis tools.
 
 # Plugin Manager
-Plugins are installed via the plugin manager. 
+Plugins are installed via the plugin manager.
 
 ![Image](images/plugin-manager.png)
 
@@ -87,4 +82,6 @@ When available licenses can be configured here. Trial licenses might not be avai
 1. Generate user token to enable a license in server
 1. Refreshs available licenses
 
-
+# Roslyn Manager
+![Image](images/config-roslyn.png)
+This displays the locally available roslyn diagnostics and its rules. More can be configured using the controls.
